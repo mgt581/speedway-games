@@ -1,0 +1,37 @@
+{
+ "id": "/speedway-games/cycle/",
+ "name": "Cycle Speedway",
+ "short_name": "Cycle Speedway",
+ "description": "Four riders, four laps, skinny wheels, no brakes. Cycle speedway at Poole, Wolverhampton and more.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#a83a1e",
+ "theme_color": "#a83a1e",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
